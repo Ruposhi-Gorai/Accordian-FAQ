@@ -1,0 +1,34 @@
+  *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .main{
+        width: 1000px;
+        margin: auto;
+        padding: 20px 20px;
+    }
+    .main h1{
+        text-align: center;
+    }
+    .q-a{
+        padding: 20px 0px;
+    }
+    .ques{
+         padding: 10px 10px;
+         background-color: rgb(228, 225, 225);
+         display: flex;
+         justify-content: space-between;
+    }
+    .ans{
+         padding: 10px 10px ;
+         font-size: 18px;
+         line-height: 26px;
+         display: none;
+    }
+    .fa{
+        font-size: 18px;
+    }
+    .active{
+        display: block;
+    }
